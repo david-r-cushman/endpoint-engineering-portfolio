@@ -33,6 +33,7 @@ The two development templates are related outcomes of this investigation, not ma
 | [Uninstall-DisplayDrivers](./powershell-driver-management.md) | Remove display driver packages that interfere with Windows upgrades. | ConfigMgr-aware endpoint remediation, operational reporting, guardrails, and safe system changes. |
 | [WinPE Deployment Lab](./winpe-deployment-lab.md) | Explore deployment mechanics abstracted by higher-level platforms. | Windows imaging, WinPE, offline servicing, and deployment automation. |
 | [GPU Cooldown Sleep](./gpu-cooldown-sleep.md) | Safely transition a workstation to sleep after GPU cooldown. | Module design, provider abstraction, telemetry, testability, and operational safety. |
+| [Start RDR2](./start-rdr2.md) | Automate a repeated Windows Efficiency Mode workaround for a game process. | Focused Win32 interop, process-state verification, and approachable PowerShell documentation. |
 
 ## Outcomes and Tradeoffs
 
@@ -47,3 +48,4 @@ AI guidance can make assistance more consistent and reviewable, but it does not 
 - [Uninstall-DisplayDrivers](./powershell-driver-management.md)
 - [WinPE Deployment Lab](./winpe-deployment-lab.md)
 - [GPU Cooldown Sleep](./gpu-cooldown-sleep.md)
+- [Start RDR2 in Windows Efficiency Mode](./start-rdr2.md)
